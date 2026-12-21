@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate activity SVGs
+      - name: Generate live stats SVGs and OSS tables
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/update_activity.py
@@ -27,6 +27,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
-          git diff --cached --quiet || git commit -m "chore: refresh activity stats [skip ci]"
+          git add assets README.md
+          git diff --cached --quiet || git commit -m "chore: refresh live GitHub stats [skip ci]"
           git push

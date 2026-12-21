@@ -38,6 +38,15 @@ const aditya = {
 
 ---
 
+## 📊 Live GitHub Snapshot
+
+<div align="center">
+  <!-- auto-generated daily by .github/workflows/update-activity.yml -->
+  <img src="assets/oss-stats.svg" width="760" alt="Live GitHub Snapshot" />
+</div>
+
+---
+
 ## 🖊️ Currently Building — Slate
 
 <div align="center">
@@ -56,26 +65,30 @@ const aditya = {
 
 ## 🌍 Open Source Contributions
 
-Real bugfixes across active AI-agent, coding-middleware, and observability codebases — every PR backed by reproduction and tests.
+<!-- OSS:START -->
+Auto-synced daily from GitHub GraphQL · **3 merged**, **8 open** across active external repositories *(last updated Dec 21, 2026 12:37 UTC)*.
 
 ### Merged (`3`)
 
-| Repository | PR | What it fixed |
-|:---|:---|:---|
-| **StaysUp/agentbus** (Go / Linux) | [#463](https://github.com/StaysUp/agentbus/pull/463) | Redact kept turn finishes before writing them to `finishes/` on disk |
-| **dreamshiftdev/dreamshift** (TypeScript) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Wait for `setsid` daemons in `/proc` before cleanup in `strays` test |
-| **dreamshiftdev/dreamshift** (TypeScript) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Isolate `XDG_CONFIG_HOME` and `GIT_CONFIG_GLOBAL` in computer-import tests |
+| Repository | PR | Change | Diff | Merged |
+|:---|:---|:---|:---|:---|
+| **StaysUp/agentbus** (Go, 783★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
+| **dreamshiftdev/dreamshift** (TypeScript, 295★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 295★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
-### Active / In Review (`6`)
+### Active / In Review (`8`)
 
-| Repository | PR | Status | What it fixes |
-|:---|:---|:---|:---|
-| **StaysUp/agentbus** | [#464](https://github.com/StaysUp/agentbus/pull/464) | Approved | Wait for waiter startup before middle exits under subreaper `-race` |
-| **StaysUp/agentbus** | [#462](https://github.com/StaysUp/agentbus/pull/462) | CI green | Run full-copy integration tests outside Linux `userns` (`ownEnv` parallel-safe) |
-| **StaysUp/agentbus** | [#573](https://github.com/StaysUp/agentbus/pull/573) | Open | Read tagged processes from host-namespace parent to fix Arch `userns` `EACCES` hang |
-| **dreamshiftdev/dreamshift** | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | In review | Coalesce concurrent OAuth refresh POSTs (RFC 9700 §4.14.2) for rotating providers |
-| **RunMaestro/Maestro** | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | In review | Report unexpected `createIpcHandler` errors to Sentry with expected-error opt-out |
-| **langfuse/langfuse-python** | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | Coerce non-string, non-bytes numeric values to `float` in `create_score` |
+| Repository | PR | Status | Change | Diff |
+|:---|:---|:---|:---|:---|
+| **RunMaestro/Maestro** (TypeScript, 3.7k★) | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | Open | fix(ipc): report unexpected createIpcHandler errors to Sentry | `+343 / -3` |
+| **StaysUp/agentbus** (Go, 783★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+35 / -2` |
+| **StaysUp/agentbus** (Go, 783★) | [#573](https://github.com/StaysUp/agentbus/pull/573) | Open | userns, proctag: read tagged processes from the host-namespace parent | `+131 / -2` |
+| **StaysUp/agentbus** (Go, 783★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
+| **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
+| **dreamshiftdev/dreamshift** (TypeScript, 295★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+343 / -1` |
+| **viraj-sh/pw-client** (Python, 25★) | [#1](https://github.com/viraj-sh/pw-client/pull/1) | Open | Add bulk downloads, CLI, quiz HTML, notifications, and polished UI | `+2273 / -712` |
+| **DivyamTheDev/cybersecurity-vulnerability-scanner** (JavaScript, 0★) | [#1](https://github.com/DivyamTheDev/cybersecurity-vulnerability-scanner/pull/1) | Open | fix: harden auth/ZAP/PDF backend, fix frontend charts/lint/themes, and improve Docker & docs | `+2366 / -26122` |
+<!-- OSS:END -->
 
 ---
 
@@ -125,9 +138,9 @@ $ phantom-player --now-playing
 
 <div align="center">
   <!-- auto-generated daily by .github/workflows/update-activity.yml -->
-  <img src="assets/streak.svg" />
+  <img src="assets/streak.svg" width="760" alt="Streak and Contribution Stats" />
   <br/><br/>
-  <img src="assets/contributions.svg" alt="Contribution Heatmap" />
+  <img src="assets/contributions.svg" width="760" alt="Contribution Heatmap" />
 </div>
 
 ---
