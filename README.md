@@ -54,6 +54,31 @@ const aditya = {
 
 ---
 
+## 🌍 Open Source Contributions
+
+Real bugfixes across active AI-agent, coding-middleware, and observability codebases — every PR backed by reproduction and tests.
+
+### Merged (`3`)
+
+| Repository | PR | What it fixed |
+|:---|:---|:---|
+| **StaysUp/agentbus** (Go / Linux) | [#463](https://github.com/StaysUp/agentbus/pull/463) | Redact kept turn finishes before writing them to `finishes/` on disk |
+| **dreamshiftdev/dreamshift** (TypeScript) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Wait for `setsid` daemons in `/proc` before cleanup in `strays` test |
+| **dreamshiftdev/dreamshift** (TypeScript) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Isolate `XDG_CONFIG_HOME` and `GIT_CONFIG_GLOBAL` in computer-import tests |
+
+### Active / In Review (`6`)
+
+| Repository | PR | Status | What it fixes |
+|:---|:---|:---|:---|
+| **StaysUp/agentbus** | [#464](https://github.com/StaysUp/agentbus/pull/464) | Approved | Wait for waiter startup before middle exits under subreaper `-race` |
+| **StaysUp/agentbus** | [#462](https://github.com/StaysUp/agentbus/pull/462) | CI green | Run full-copy integration tests outside Linux `userns` (`ownEnv` parallel-safe) |
+| **StaysUp/agentbus** | [#573](https://github.com/StaysUp/agentbus/pull/573) | Open | Read tagged processes from host-namespace parent to fix Arch `userns` `EACCES` hang |
+| **dreamshiftdev/dreamshift** | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | In review | Coalesce concurrent OAuth refresh POSTs (RFC 9700 §4.14.2) for rotating providers |
+| **RunMaestro/Maestro** | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | In review | Report unexpected `createIpcHandler` errors to Sentry with expected-error opt-out |
+| **langfuse/langfuse-python** | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | Coerce non-string, non-bytes numeric values to `float` in `create_score` |
+
+---
+
 ## 🚀 More Projects
 
 <div align="center">
