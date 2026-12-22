@@ -66,7 +66,7 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **3 merged**, **9 open** across active external repositories *(last updated Dec 22, 2026 19:17 UTC)*.
+Auto-synced daily from GitHub GraphQL · **3 merged**, **11 open** across active external repositories *(last updated Dec 22, 2026 19:25 UTC)*.
 
 ### Merged (`3`)
 
@@ -76,11 +76,13 @@ Auto-synced daily from GitHub GraphQL · **3 merged**, **9 open** across active 
 | **dreamshiftdev/dreamshift** (TypeScript, 354★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
 | **dreamshiftdev/dreamshift** (TypeScript, 354★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
-### Active / In Review (`9`)
+### Active / In Review (`11`)
 
 | Repository | PR | Status | Change | Diff |
 |:---|:---|:---|:---|:---|
+| **version-fox/vfox** (Go, 4.0k★) | [#1027](https://github.com/version-fox/vfox/pull/1027) | Open | fix(http): honor Host header overrides via Request.Host | `+70 / -28` |
 | **RunMaestro/Maestro** (TypeScript, 3.7k★) | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | Open | fix(ipc): report unexpected createIpcHandler errors to Sentry | `+468 / -5` |
+| **study8677/repobrain** (Python, 1.4k★) | [#372](https://github.com/study8677/repobrain/pull/372) | Open | fix(python): require equality when detecting __main__ guards | `+54 / -3` |
 | **StaysUp/agentbus** (Go, 789★) | [#641](https://github.com/StaysUp/agentbus/pull/641) | Open | api, store: report discarded reason when applying a discarded Copy turn | `+137 / -1` |
 | **StaysUp/agentbus** (Go, 789★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+35 / -2` |
 | **StaysUp/agentbus** (Go, 789★) | [#573](https://github.com/StaysUp/agentbus/pull/573) | Open | userns, proctag: read tagged processes from the host-namespace parent | `+131 / -2` |
