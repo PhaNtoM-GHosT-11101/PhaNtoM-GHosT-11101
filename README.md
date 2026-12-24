@@ -14,8 +14,6 @@
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3APhaNtoM-GHosT-11101&query=total_count&prefix=TOTAL+COMMITS%3A+&style=for-the-badge&color=7aa2f7&logo=github" />
 &nbsp;
 <img src="https://img.shields.io/badge/Location-Tripura%2C%20India-e0af68?style=for-the-badge&logo=googlemaps&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Open%20to-Internships-9ece6a?style=for-the-badge&logo=handshake&logoColor=white" />
 
 </div>
 
@@ -28,11 +26,12 @@ const aditya = {
   handle     : "PhaNtoM-GHosT-11101",
   pronouns   : "he/him",
   location   : "Tripura, India 🇮🇳",
-  studying   : "NIT Agartala",
+  studying   : "B.Tech Computational Math, NIT Agartala '28 (3rd year)",
+  building   : "AI agent backends, Linux systems fixes & developer tools",
+  languages  : ["Python", "Go", "TypeScript", "C++"],
+  askMeAbout : ["AI Agents", "Linux", "Concurrency", "Docker", "PostgreSQL", "Qt 6"],
+  leetcode   : "210 solved (1,460 rating)",
   philosophy : "If it sounds fun, I'll build it.",
-  building   : "Slate — a Qt 6 settings app for a tablet Linux ignores",
-  askMeAbout : ["Linux", "Terminal UIs", "Qt / C++", "PWAs", "EPUB parsing"],
-  funFact    : "I got tired of reading apps, so I built my own.",
 };
 ```
 
@@ -97,6 +96,12 @@ Auto-synced daily from GitHub GraphQL · **3 merged**, **11 open** across active
 
 ## 🚀 More Projects
 
+| **Agentic Shot Pipeline** | **MSS Feedback** |
+|:---|:---|
+| Multi-worker 6-stage AI video pipeline (`story → plan → images → clips → check → compose`) with a PostgreSQL `SKIP LOCKED` queue, append-only credit ledger, `30s` leases/heartbeats, crash takeover (`41.5s`, `0` double charges), Redis `SET NX` single-flight cache, provider fallback, and SSE progress. | Mobile-first campus meal rating and issue-tracking platform used by **60 live students** at NIT Agartala — daily ratings, public complaints with upvotes, praise wall, menu board, moderation panel, and automated email alerts. |
+| `Python` `FastAPI` `PostgreSQL` `Redis` `Docker` | `Next.js 14` `TypeScript` `Supabase` `PostgreSQL` |
+| [**Code →**](https://github.com/PhaNtoM-GHosT-11101/Cornflakes-Media-Intern-Agentic-Shot-Pipeline) | [**Live →**](https://mss-feedback.vercel.app) · [**Code →**](https://github.com/PhaNtoM-GHosT-11101/mss-feedback) |
+
 <div align="center">
 
 | <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/pagehabit/main/og-image.png" width="420" /> | <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/Adi_Draw/main/docs/screenshot-dark.png" width="420" /> |
@@ -132,7 +137,7 @@ $ phantom-player --now-playing
 ## 🛠️ Tech Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,qt,python,ts,js,html,css,linux,arch,bash,git,github,docker,postgres,redis,fastapi,nodejs,cmake,vscode&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,go,ts,cpp,rust,js,qt,nextjs,fastapi,nodejs,postgres,redis,supabase,docker,linux,arch,bash,git,github,cmake&theme=dark&perline=10" />
 </div>
 
 ---
