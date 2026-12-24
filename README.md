@@ -65,15 +65,15 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **3 merged**, **11 open** across active external repositories *(last updated Dec 24, 2026 01:21 UTC)*.
+Auto-synced daily from GitHub GraphQL · **3 merged**, **11 open** across active external repositories *(last updated Dec 24, 2026 06:14 UTC)*.
 
 ### Merged (`3`)
 
 | Repository | PR | Change | Diff | Merged |
 |:---|:---|:---|:---|:---|
 | **StaysUp/agentbus** (Go, 794★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
-| **dreamshiftdev/dreamshift** (TypeScript, 394★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
-| **dreamshiftdev/dreamshift** (TypeScript, 394★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 401★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 401★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
 ### Active / In Review (`11`)
 
@@ -88,7 +88,7 @@ Auto-synced daily from GitHub GraphQL · **3 merged**, **11 open** across active
 | **StaysUp/agentbus** (Go, 794★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
 | **SREGym/SREGym** (Python, 458★) | [#1290](https://github.com/SREGym/SREGym/pull/1290) | Open | fix(codex): respect CODEX_HOME when computing network egress rules | `+56 / -2` |
-| **dreamshiftdev/dreamshift** (TypeScript, 394★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
+| **dreamshiftdev/dreamshift** (TypeScript, 401★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
 | **DivyamTheDev/cybersecurity-vulnerability-scanner** (JavaScript, 0★) | [#1](https://github.com/DivyamTheDev/cybersecurity-vulnerability-scanner/pull/1) | Open | fix: harden auth/ZAP/PDF backend, fix frontend charts/lint/themes, and improve Docker & docs | `+2366 / -26122` |
 <!-- OSS:END -->
 
