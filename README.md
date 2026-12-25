@@ -95,6 +95,22 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active 
 
 ## 🚀 More Projects
 
+### ⚡ Human Benchmark v2
+
+<div align="center">
+  <a href="https://human-benchmark-v2.onrender.com">
+    <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/human-benchmark-v2/main/web/public/og-card.png" width="760" alt="Human Benchmark v2 — Live Cognitive & Perceptual Arena" />
+  </a>
+</div>
+
+Full-stack cognitive & daily perceptual benchmark arena compiled into one native **Rust** binary (`axum` + SQLite WAL + Turso cloud sync + WebSockets + Google Sign-In) with an embedded React 19 + TypeScript PWA frontend. Includes 13 real-time drills (Reaction Time, Aim Trainer, Chimp Test, Typing WPM, Dot Swarm, Angle Match & more), a daily 5-round challenge, and real-player percentile curves + leaderboards.
+
+`Rust` `Axum` `React 19` `TypeScript` `SQLite` `Turso` `WebSockets`
+
+[**Play Live →**](https://human-benchmark-v2.onrender.com) · [**Daily Challenge →**](https://human-benchmark-v2.onrender.com/daily) · [**Leaderboard →**](https://human-benchmark-v2.onrender.com/leaderboard) · [**Code →**](https://github.com/PhaNtoM-GHosT-11101/human-benchmark-v2)
+
+---
+
 | **Agentic Shot Pipeline** | **MSS Feedback** |
 |:---|:---|
 | Multi-worker 6-stage AI video pipeline (`story → plan → images → clips → check → compose`) with a PostgreSQL `SKIP LOCKED` queue, append-only credit ledger, `30s` leases/heartbeats, crash takeover (`41.5s`, `0` double charges), Redis `SET NX` single-flight cache, provider fallback, and SSE progress. | Mobile-first campus meal rating and issue-tracking platform used by **60 live students** at NIT Agartala — daily ratings, public complaints with upvotes, praise wall, menu board, moderation panel, and automated email alerts. |
