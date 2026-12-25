@@ -65,7 +65,7 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **4 merged**, **10 open** across active external repositories *(last updated Dec 25, 2026 11:51 UTC)*.
+Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active external repositories *(last updated Dec 25, 2026 11:52 UTC)*.
 
 ### Merged (`4`)
 
@@ -76,7 +76,7 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **10 open** across active
 | **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
 | **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
-### Active / In Review (`10`)
+### Active / In Review (`9`)
 
 | Repository | PR | Status | Change | Diff |
 |:---|:---|:---|:---|:---|
@@ -89,7 +89,6 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **10 open** across active
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
 | **SREGym/SREGym** (Python, 458★) | [#1290](https://github.com/SREGym/SREGym/pull/1290) | Open | fix(codex): respect CODEX_HOME when computing network egress rules | `+56 / -2` |
 | **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
-| **DivyamTheDev/cybersecurity-vulnerability-scanner** (JavaScript, 0★) | [#1](https://github.com/DivyamTheDev/cybersecurity-vulnerability-scanner/pull/1) | Open | fix: harden auth/ZAP/PDF backend, fix frontend charts/lint/themes, and improve Docker & docs | `+2366 / -26122` |
 <!-- OSS:END -->
 
 ---
