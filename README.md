@@ -65,7 +65,7 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active external repositories *(last updated Dec 25, 2026 11:52 UTC)*.
+Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active external repositories *(last updated Dec 25, 2026 16:28 UTC)*.
 
 ### Merged (`4`)
 
@@ -73,8 +73,8 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active 
 |:---|:---|:---|:---|:---|
 | **study8677/repobrain** (Python, 1.4k★) | [#372](https://github.com/study8677/repobrain/pull/372) | fix(python): require equality when detecting __main__ guards | `+54 / -3` | 2026-12-25 |
 | **StaysUp/agentbus** (Go, 794★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
-| **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
-| **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 452★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 452★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
 ### Active / In Review (`9`)
 
@@ -82,13 +82,13 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **9 open** across active 
 |:---|:---|:---|:---|:---|
 | **version-fox/vfox** (Go, 4.0k★) | [#1027](https://github.com/version-fox/vfox/pull/1027) | Open | fix(http): honor Host header overrides via Request.Host | `+326 / -28` |
 | **RunMaestro/Maestro** (TypeScript, 3.7k★) | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | Open | fix(ipc): report unexpected createIpcHandler errors to Sentry | `+492 / -5` |
-| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1294](https://github.com/RocketPy-Team/RocketPy/pull/1294) | Open | ENH: make origin_lat and origin_lon optional in export_ellipses_to_kml | `+60 / -9` |
+| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1294](https://github.com/RocketPy-Team/RocketPy/pull/1294) | Open | ENH: make origin_lat and origin_lon optional in export_ellipses_to_kml | `+95 / -9` |
 | **StaysUp/agentbus** (Go, 794★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+35 / -4` |
 | **StaysUp/agentbus** (Go, 794★) | [#641](https://github.com/StaysUp/agentbus/pull/641) | Open | api, store: report discarded reason when applying a discarded Copy turn | `+81 / -1` |
 | **StaysUp/agentbus** (Go, 794★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
 | **SREGym/SREGym** (Python, 458★) | [#1290](https://github.com/SREGym/SREGym/pull/1290) | Open | fix(codex): respect CODEX_HOME when computing network egress rules | `+56 / -2` |
-| **dreamshiftdev/dreamshift** (TypeScript, 449★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
+| **dreamshiftdev/dreamshift** (TypeScript, 452★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
 <!-- OSS:END -->
 
 ---
