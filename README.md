@@ -28,7 +28,7 @@ const aditya = {
   location   : "Tripura, India 🇮🇳",
   studying   : "B.Tech Computational Math, NIT Agartala '28 (3rd year)",
   building   : "AI agent backends, Linux systems fixes & developer tools",
-  languages  : ["Python", "Go", "TypeScript", "C++"],
+  languages  : ["Python", "Go", "TypeScript", "C++", "Rust"],
   askMeAbout : ["AI Agents", "Linux", "Concurrency", "Docker", "PostgreSQL", "Qt 6"],
   leetcode   : "210 solved (1,460 rating)",
   philosophy : "If it sounds fun, I'll build it.",
@@ -112,6 +112,12 @@ Auto-synced daily from GitHub GraphQL · **4 merged**, **10 open** across active
 | [**Live →**](https://phantom-ghost-11101.github.io/pagehabit/) · [Code →](https://github.com/PhaNtoM-GHosT-11101/pagehabit) | [**Code →**](https://github.com/PhaNtoM-GHosT-11101/Adi_Draw) |
 
 </div>
+
+### ◈ ADI Code
+
+Native Rust desktop IDE for LeetCode — no Electron, no browser tab lag. Single `~12 MB` binary using `egui`/`eframe` with a local `3,500+` problem cache, syntax highlighting, `Ctrl+Shift+P` command palette, auto-saved drafts, inline diagrams, 8 themes with live opacity, and an integrated shell + Python scratchpad.
+
+`Rust` `egui` `eframe` `MIT` · [**Code →**](https://github.com/PhaNtoM-GHosT-11101/adi-code)
 
 ### 🎵 Phantom Player
 

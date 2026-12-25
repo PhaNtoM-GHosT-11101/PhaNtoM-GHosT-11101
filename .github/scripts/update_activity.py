@@ -24,11 +24,12 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT_DIR = os.environ.get("OUT_DIR", "assets")
 README_PATH = os.environ.get("README_PATH", "README.md")
 
-# Exclude starter/sandbox repos so upstream engineering stats stay honest.
+# Exclude starter/sandbox/small bulk-refactor repos so upstream engineering stats stay focused.
 EXCLUDED_REPOS = {
     "firstcontributions/first-contributions",
     "unnati9319-art/flushit",
     "is-a-dev/register",
+    "DivyamTheDev/cybersecurity-vulnerability-scanner",
 }
 
 # Tokyo Night palette
