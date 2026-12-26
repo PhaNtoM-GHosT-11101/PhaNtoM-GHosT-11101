@@ -65,33 +65,34 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **5 merged**, **11 open** across active external repositories *(last updated Dec 26, 2026 12:44 UTC)*.
+Auto-synced daily from GitHub GraphQL · **6 merged**, **11 open** across active external repositories *(last updated Dec 26, 2026 16:55 UTC)*.
 
-### Merged (`5`)
+### Merged (`6`)
 
 | Repository | PR | Change | Diff | Merged |
 |:---|:---|:---|:---|:---|
+| **version-fox/vfox** (Go, 4.0k★) | [#1195](https://github.com/version-fox/vfox/pull/1195) | fix(install): install armv7 on 32-bit ARM Linux with a 64-bit kernel | `+34 / -2` | 2026-12-26 |
 | **study8677/repobrain** (Python, 1.4k★) | [#372](https://github.com/study8677/repobrain/pull/372) | fix(python): require equality when detecting __main__ guards | `+54 / -3` | 2026-12-25 |
 | **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1294](https://github.com/RocketPy-Team/RocketPy/pull/1294) | ENH: make origin_lat and origin_lon optional in export_ellipses_to_kml | `+95 / -9` | 2026-12-25 |
 | **StaysUp/agentbus** (Go, 795★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
-| **dreamshiftdev/dreamshift** (TypeScript, 466★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
-| **dreamshiftdev/dreamshift** (TypeScript, 466★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 468★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 468★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 
 ### Active / In Review (`11`)
 
 | Repository | PR | Status | Change | Diff |
 |:---|:---|:---|:---|:---|
-| **stablyai/orca** (TypeScript, 214.5k★) | [#84308](https://github.com/stablyai/orca/pull/84308) | Open | fix(source-control): detect leftover conflict markers in working-tree-encoding files | `+667 / -9` |
 | **version-fox/vfox** (Go, 4.0k★) | [#1027](https://github.com/version-fox/vfox/pull/1027) | Open | fix(http): honor Host header overrides via Request.Host | `+969 / -32` |
-| **version-fox/vfox** (Go, 4.0k★) | [#1195](https://github.com/version-fox/vfox/pull/1195) | Open | fix(install): install armv7 on 32-bit ARM Linux with a 64-bit kernel | `+34 / -2` |
 | **RunMaestro/Maestro** (TypeScript, 3.7k★) | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | Open | fix(ipc): report unexpected createIpcHandler errors to Sentry | `+492 / -5` |
+| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1366](https://github.com/RocketPy-Team/RocketPy/pull/1366) | Open | BUG: keep final state outside flux_time in LevelBasedTank | `+24 / -1` |
+| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1365](https://github.com/RocketPy-Team/RocketPy/pull/1365) | Open | BUG: prevent float32 complex-step division from producing NaN on NumPy 2 | `+19 / -1` |
 | **StaysUp/agentbus** (Go, 795★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+31 / -3` |
 | **StaysUp/agentbus** (Go, 795★) | [#641](https://github.com/StaysUp/agentbus/pull/641) | Open | api, store: report discarded reason when applying a discarded Copy turn | `+81 / -1` |
 | **StaysUp/agentbus** (Go, 795★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
-| **dreamshiftdev/dreamshift** (TypeScript, 466★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
+| **dreamshiftdev/dreamshift** (TypeScript, 468★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
 | **SREGym/SREGym** (Python, 458★) | [#1290](https://github.com/SREGym/SREGym/pull/1290) | Open | fix(codex): respect CODEX_HOME when computing network egress rules | `+56 / -2` |
-| **mrwogu/promptscript** (TypeScript, 327★) | [#1344](https://github.com/mrwogu/promptscript/pull/1344) | Approved | fix(formatters): keep skill frontmatter valid for flow mappings and ... | `+150 / -10` |
+| **mrwogu/promptscript** (TypeScript, 327★) | [#1344](https://github.com/mrwogu/promptscript/pull/1344) | Approved | fix(formatters): keep skill frontmatter valid for flow mappings and ... | `+252 / -10` |
 <!-- OSS:END -->
 
 *Also co-authored and merged:* **brunnojob/patchscope** (JavaScript, 590★) [`#62`](https://github.com/brunnojob/patchscope/pull/62) — Azure Pipelines & CircleCI zero-install review examples (`c22e220`, adapted from `#60`, `2026-12-26`).
