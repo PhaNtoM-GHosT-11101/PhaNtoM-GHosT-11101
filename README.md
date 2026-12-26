@@ -94,6 +94,8 @@ Auto-synced daily from GitHub GraphQL · **5 merged**, **11 open** across active
 | **mrwogu/promptscript** (TypeScript, 327★) | [#1344](https://github.com/mrwogu/promptscript/pull/1344) | Approved | fix(formatters): keep skill frontmatter valid for flow mappings and ... | `+150 / -10` |
 <!-- OSS:END -->
 
+*Also co-authored and merged:* **brunnojob/patchscope** (JavaScript, 590★) [`#62`](https://github.com/brunnojob/patchscope/pull/62) — Azure Pipelines & CircleCI zero-install review examples (`c22e220`, adapted from `#60`, `2026-12-26`).
+
 ---
 
 ## 🚀 More Projects
@@ -106,7 +108,7 @@ Auto-synced daily from GitHub GraphQL · **5 merged**, **11 open** across active
   </a>
 </div>
 
-Full-stack cognitive & daily perceptual benchmark arena compiled into one native **Rust** binary (`axum` + SQLite WAL + Turso cloud sync + WebSockets + Google Sign-In) with an embedded React 19 + TypeScript PWA frontend. Includes 13 real-time drills (Reaction Time, Aim Trainer, Chimp Test, Typing WPM, Dot Swarm, Angle Match & more), a daily 5-round challenge, and real-player percentile curves + leaderboards.
+Full-stack cognitive & daily perceptual benchmark arena compiled into one native **Rust** binary (`axum` + SQLite WAL + Turso cloud sync + WebSockets + Google Sign-In) with an embedded React 19 + TypeScript PWA frontend. Includes 14 real-time drills (Reaction Time, Aim Trainer, Chimp Test, Typing WPM, Wordle, Dot Swarm, Angle Match & more), a daily 5-round challenge, and real-player percentile curves + leaderboards.
 
 `Rust` `Axum` `React 19` `TypeScript` `SQLite` `Turso` `WebSockets`
 
