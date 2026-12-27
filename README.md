@@ -65,7 +65,7 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **9 merged**, **13 open** across active external repositories *(last updated Dec 27, 2026 18:57 UTC)*.
+Auto-synced daily from GitHub GraphQL · **9 merged**, **13 open** across active external repositories *(last updated Dec 27, 2026 19:05 UTC)*.
 
 ### Merged (`9`)
 
@@ -95,7 +95,7 @@ Auto-synced daily from GitHub GraphQL · **9 merged**, **13 open** across active
 | **StaysUp/agentbus** (Go, 795★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
 | **dreamshiftdev/dreamshift** (TypeScript, 496★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
-| **igerber/diff-diff** (Python, 422★) | [#1208](https://github.com/igerber/diff-diff/pull/1208) | Open | fix(synthetic_did): canonicalize and validate post_periods as a suffix | `+89 / -8` |
+| **igerber/diff-diff** (Python, 422★) | [#1208](https://github.com/igerber/diff-diff/pull/1208) | Open | fix(synthetic_did): canonicalize and validate post_periods as a suffix | `+123 / -13` |
 | **mrwogu/promptscript** (TypeScript, 328★) | [#1433](https://github.com/mrwogu/promptscript/pull/1433) | Approved | fix(cli): treat stale files with CRLF line endings as unchanged | `+59 / -16` |
 | **mrwogu/promptscript** (TypeScript, 328★) | [#1434](https://github.com/mrwogu/promptscript/pull/1434) | Open | fix(resolver): allow relative imports when root and entry differ via symlinks | `+133 / -3` |
 <!-- OSS:END -->
