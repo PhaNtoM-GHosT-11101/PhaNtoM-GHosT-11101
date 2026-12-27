@@ -65,38 +65,38 @@ const aditya = {
 ## 🌍 Open Source Contributions
 
 <!-- OSS:START -->
-Auto-synced daily from GitHub GraphQL · **9 merged**, **13 open** across active external repositories *(last updated Dec 27, 2026 19:05 UTC)*.
+Auto-synced daily from GitHub GraphQL · **12 merged**, **10 open** across active external repositories *(last updated Dec 27, 2026 21:07 UTC)*.
 
-### Merged (`9`)
+### Merged (`12`)
 
 | Repository | PR | Change | Diff | Merged |
 |:---|:---|:---|:---|:---|
 | **version-fox/vfox** (Go, 4.0k★) | [#1195](https://github.com/version-fox/vfox/pull/1195) | fix(install): install armv7 on 32-bit ARM Linux with a 64-bit kernel | `+34 / -2` | 2026-12-26 |
 | **study8677/repobrain** (Python, 1.4k★) | [#372](https://github.com/study8677/repobrain/pull/372) | fix(python): require equality when detecting __main__ guards | `+54 / -3` | 2026-12-25 |
+| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1365](https://github.com/RocketPy-Team/RocketPy/pull/1365) | BUG: prevent float32 complex-step division from producing NaN on NumPy 2 | `+42 / -5` | 2026-12-27 |
 | **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1294](https://github.com/RocketPy-Team/RocketPy/pull/1294) | ENH: make origin_lat and origin_lon optional in export_ellipses_to_kml | `+95 / -9` | 2026-12-25 |
 | **sno-ai/agent-skills** (Shell, 890★) | [#317](https://github.com/sno-ai/agent-skills/pull/317) | fix(pl): reject empty --arg value in script-running.sh | `+9 / -1` | 2026-12-27 |
-| **StaysUp/agentbus** (Go, 795★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
-| **dreamshiftdev/dreamshift** (TypeScript, 496★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
-| **dreamshiftdev/dreamshift** (TypeScript, 496★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
+| **StaysUp/agentbus** (Go, 796★) | [#463](https://github.com/StaysUp/agentbus/pull/463) | runner: redact kept finishes before writing to finishes/ | `+44 / -0` | 2026-12-15 |
+| **dreamshiftdev/dreamshift** (TypeScript, 498★) | [#2094](https://github.com/dreamshiftdev/dreamshift/pull/2094) | Tests: isolate XDG_CONFIG_HOME and GIT_CONFIG_GLOBAL in computer-import tests | `+12 / -2` | 2026-12-13 |
+| **dreamshiftdev/dreamshift** (TypeScript, 498★) | [#2095](https://github.com/dreamshiftdev/dreamshift/pull/2095) | Tests: wait for setsid daemons in /proc before endOpStrays in strays test | `+2 / -0` | 2026-12-13 |
 | **SREGym/SREGym** (Python, 460★) | [#1290](https://github.com/SREGym/SREGym/pull/1290) | fix(codex): respect CODEX_HOME when computing network egress rules | `+291 / -71` | 2026-12-27 |
+| **igerber/diff-diff** (Python, 422★) | [#1208](https://github.com/igerber/diff-diff/pull/1208) | fix(synthetic_did): canonicalize and validate post_periods as a suffix | `+123 / -13` | 2026-12-27 |
+| **mrwogu/promptscript** (TypeScript, 328★) | [#1433](https://github.com/mrwogu/promptscript/pull/1433) | fix(cli): treat stale files with CRLF line endings as unchanged | `+59 / -16` | 2026-12-27 |
 | **mrwogu/promptscript** (TypeScript, 328★) | [#1344](https://github.com/mrwogu/promptscript/pull/1344) | fix(formatters): keep skill frontmatter valid for flow mappings and ... | `+256 / -10` | 2026-12-27 |
 
-### Active / In Review (`13`)
+### Active / In Review (`10`)
 
 | Repository | PR | Status | Change | Diff |
 |:---|:---|:---|:---|:---|
 | **version-fox/vfox** (Go, 4.0k★) | [#1027](https://github.com/version-fox/vfox/pull/1027) | Open | fix(http): honor Host header overrides via Request.Host | `+588 / -14` |
 | **RunMaestro/Maestro** (TypeScript, 3.7k★) | [#2404](https://github.com/RunMaestro/Maestro/pull/2404) | Open | fix(ipc): report unexpected createIpcHandler errors to Sentry | `+492 / -5` |
 | **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1367](https://github.com/RocketPy-Team/RocketPy/pull/1367) | Open | BUG: reject non-finite drag, wind, thrust, mass, radius, and inertia inputs | `+214 / -22` |
-| **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1365](https://github.com/RocketPy-Team/RocketPy/pull/1365) | Open | BUG: prevent float32 complex-step division from producing NaN on NumPy 2 | `+40 / -4` |
 | **RocketPy-Team/RocketPy** (Python, 1.2k★) | [#1366](https://github.com/RocketPy-Team/RocketPy/pull/1366) | Open | BUG: keep final state outside flux_time in LevelBasedTank | `+70 / -6` |
-| **StaysUp/agentbus** (Go, 795★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+31 / -3` |
-| **StaysUp/agentbus** (Go, 795★) | [#641](https://github.com/StaysUp/agentbus/pull/641) | Open | api, store: report discarded reason when applying a discarded Copy turn | `+81 / -1` |
-| **StaysUp/agentbus** (Go, 795★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
+| **StaysUp/agentbus** (Go, 796★) | [#462](https://github.com/StaysUp/agentbus/pull/462) | Open | cmd/agentbus: run full-copy integration tests outside Linux userns (#118) | `+31 / -3` |
+| **StaysUp/agentbus** (Go, 796★) | [#641](https://github.com/StaysUp/agentbus/pull/641) | Open | api, store: report discarded reason when applying a discarded Copy turn | `+81 / -1` |
+| **StaysUp/agentbus** (Go, 796★) | [#464](https://github.com/StaysUp/agentbus/pull/464) | Open | testwait: wait for waiter startup before middle exits in TestWaitEndsWhenItsParentHasGone | `+9 / -1` |
 | **langfuse/langfuse-python** (Python, 531★) | [#2247](https://github.com/langfuse/langfuse-python/pull/2247) | Open | fix(scores): coerce non-string numeric values to float in create_score (#2057) | `+61 / -2` |
-| **dreamshiftdev/dreamshift** (TypeScript, 496★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
-| **igerber/diff-diff** (Python, 422★) | [#1208](https://github.com/igerber/diff-diff/pull/1208) | Open | fix(synthetic_did): canonicalize and validate post_periods as a suffix | `+123 / -13` |
-| **mrwogu/promptscript** (TypeScript, 328★) | [#1433](https://github.com/mrwogu/promptscript/pull/1433) | Approved | fix(cli): treat stale files with CRLF line endings as unchanged | `+59 / -16` |
+| **dreamshiftdev/dreamshift** (TypeScript, 498★) | [#5715](https://github.com/dreamshiftdev/dreamshift/pull/5715) | Open | Connectors: coalesce concurrent OAuth refresh POSTs (#5671) | `+359 / -1` |
 | **mrwogu/promptscript** (TypeScript, 328★) | [#1434](https://github.com/mrwogu/promptscript/pull/1434) | Open | fix(resolver): allow relative imports when root and entry differ via symlinks | `+133 / -3` |
 <!-- OSS:END -->
 
