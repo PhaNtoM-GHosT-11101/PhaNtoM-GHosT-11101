@@ -46,19 +46,19 @@ const aditya = {
 
 ---
 
-## 🖊️ Currently Building — Slate
+## 🖊️ Currently Building — SlateBoard
 
 <div align="center">
-  <a href="https://github.com/PhaNtoM-GHosT-11101/slate">
-    <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/slate/main/docs/slate-mapping.png" width="760" alt="Slate screen mapping" />
+  <a href="https://github.com/PhaNtoM-GHosT-11101/slateboard">
+    <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/slateboard/main/docs/screenshots/board-dark.png" width="760" alt="SlateBoard — 10 textured handwriting pens on dot grid paper" />
   </a>
 </div>
 
-> My drawing tablet works on Windows and macOS. On Linux it was a rectangle that drew in the wrong place — so I wrote the settings app it was missing. Screen mapping, pen pressure curves, and all twelve express keys, in one small Qt 6 app that edits your Hyprland config safely and rolls back if the reload fails.
+> My drawing tablet works on Windows and macOS. On Linux I built [**Slate**](https://github.com/PhaNtoM-GHosT-11101/slate) for driver settings and [**Adi Draw**](https://github.com/PhaNtoM-GHosT-11101/Adi_Draw) for sketching — then merged the essential core of both into **SlateBoard**, a single **~749 KB** native **C++17 / Qt 6 Quick** binary with zero Electron and zero WebView. 10 textured handwriting pens, One Euro smoothing, context-aware VEIKK A15 express keys (`K1`–`K12`), and a visual stylus customizer (hold front to erase, hold rear to pan, release to snap back to your pen).
 
-`C++` `Qt 6` `Wayland` `Hyprland` `evdev`
+`C++17` `Qt 6 Quick` `Wayland` `Hyprland` `evdev`
 
-[**Repository →**](https://github.com/PhaNtoM-GHosT-11101/slate) · [**v0.2.0 release →**](https://github.com/PhaNtoM-GHosT-11101/slate/releases/tag/v0.2.0)
+[**Repository →**](https://github.com/PhaNtoM-GHosT-11101/slateboard) · [**v0.2.0 release →**](https://github.com/PhaNtoM-GHosT-11101/slateboard/releases/tag/v0.2.0) · [**Slate →**](https://github.com/PhaNtoM-GHosT-11101/slate)
 
 ---
 
