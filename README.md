@@ -141,7 +141,7 @@ Full-stack cognitive & daily perceptual benchmark arena compiled into one native
 
 ### ◈ ADI Code
 
-Native Rust desktop IDE for LeetCode — no Electron, no browser tab lag. Single `~12 MB` binary using `egui`/`eframe` with a local `3,500+` problem cache, syntax highlighting, `Ctrl+Shift+P` command palette, auto-saved drafts, inline diagrams, **Gemini AI auto-generated answers** (approach, complexity, steps, edge cases & cached solution code), 8 themes with live opacity, and an integrated shell + Python scratchpad.
+Native Rust desktop IDE for LeetCode — no Electron, no browser tab lag. Single `~12 MB` binary using `egui`/`eframe` with a local `3,500+` problem cache, syntax highlighting, `Ctrl+Shift+P` command palette, auto-saved drafts, inline diagrams, **Gemini AI auto-generated answers, code review with topic explanations & exportable practice logs** (`.md`/`.csv`/`.json`), 8 themes with live opacity, and an integrated shell + Python scratchpad.
 
 `Rust` `egui` `eframe` `Gemini AI` `MIT` · [**Code →**](https://github.com/PhaNtoM-GHosT-11101/adi-code)
 
