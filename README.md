@@ -122,6 +122,22 @@ Full-stack cognitive & daily perceptual benchmark arena compiled into one native
 
 ---
 
+### ♞ KnightGauntlet — 24-Bot Chess Ladder
+
+<div align="center">
+  <a href="https://phantom-ghost-11101.github.io/chess-coach-ai/">
+    <img src="https://raw.githubusercontent.com/PhaNtoM-GHosT-11101/chess-coach-ai/main/public/og-preview.png" width="760" alt="KnightGauntlet — 24-Bot Chess Ladder (400–2700 Elo)" />
+  </a>
+</div>
+
+Browser-based chess campaign across **24 handcrafted Stockfish 19 WASM bots (`400` → `2700` Elo)** and **5 chapters** — zero backend, zero accounts, instant speedrun timers, 3-star mastery, achievements, and shareable **`1080×1080` PNG victory cards**. Includes a **2D Classic default** (silky satin squares, flush eval bar, capture shockwaves/sparks, right-click arrows) plus a 1-click **3D Three.js parlor**, **12 board themes**, **8 piece styles**, Grandmaster Club (dark) & Editorial Paper (light) themes, and synthesized hardwood audio foley.
+
+`TypeScript` `React 19` `Three.js` `Stockfish 19` `WebAssembly` `Tailwind CSS`
+
+[**Play Live →**](https://phantom-ghost-11101.github.io/chess-coach-ai/) · [**How I Built This →**](https://github.com/PhaNtoM-GHosT-11101/chess-coach-ai/blob/main/docs/HOW_I_BUILT_THIS.md) · [**Code →**](https://github.com/PhaNtoM-GHosT-11101/chess-coach-ai)
+
+---
+
 | **Agentic Shot Pipeline** | **MSS Feedback** |
 |:---|:---|
 | Multi-worker 6-stage AI video pipeline (`story → plan → images → clips → check → compose`) with a PostgreSQL `SKIP LOCKED` queue, append-only credit ledger, `30s` leases/heartbeats, crash takeover (`41.5s`, `0` double charges), Redis `SET NX` single-flight cache, provider fallback, and SSE progress. | Mobile-first campus meal rating and issue-tracking platform used by **60 live students** at NIT Agartala — daily ratings, public complaints with upvotes, praise wall, menu board, moderation panel, and automated email alerts. |
